@@ -1,8 +1,8 @@
 # Crispy Hub Website
 
 **Module:** WEDE5020 Web Development (The Independent Institute of Education)
-**Student name:** [add your full name]
-**Student number:** [add your student number]
+**Student name:** [Mphahlele Lebogang Cynthia].
+**Student number:** [ST10513869].
 **Live site:** https://lebo031307.github.io/crispy-hub/
 
 Crispy Hub is a **fictional** South African fried chicken restaurant, created for a student web development project. It is not connected to any real company.
@@ -98,4 +98,4 @@ The Independent Institute of Education (2026) *WEDE5020 Web Development study gu
 W3Schools (2026) *HTML, CSS and JavaScript tutorials*. Available at: https://www.w3schools.com/ (Accessed: 6 December 2026).
 
 ### Image credits
-Add the source and licence of every photo in `images/` here (for example Unsplash, Pexels or Pixabay).
+Food photos are from Pexels (https://www.pexels.com), used under the Pexels License (https://www.pexels.com/license/). Photographers: Alankrit Saini, Ali Dashti, Alleksana, Caleboquendo, Chicken Mackay, Cristian Arteaga, Enesfilm, Eric Moura, Gonzalo Ruiz, Mahmut Zeytin, Merkhat Amangeldinov, Mounir Salah, Nick Mayer and Peter Xie. The Crispy Hub logo was designed by me in Canva. This is a non-commercial student project.
