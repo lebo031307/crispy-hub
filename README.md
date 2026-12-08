@@ -2,7 +2,6 @@
 
 **Module:** WEDE5020 Web Development (The Independent Institute of Education)
 **Student name:** Mphahlele Lebogang Cynthia.
-**Student number:** ST10513869.
 **Live site:** https://lebo031307.github.io/crispy-hub/
 
 Crispy Hub is a **fictional** South African fried chicken restaurant, created for a student web development project. It is not connected to any real company.
@@ -38,6 +37,7 @@ WEDE5020/
   js/script.js
   data/products.json
   images/
+  docs/screenshots/   (desktop, tablet and mobile screenshots)
   robots.txt
   sitemap.xml
   README.md
@@ -72,6 +72,7 @@ Add screenshots (desktop, tablet and mobile) here, taken with the browser develo
 - **Images:** renamed misspelt files and compressed images from about 16 MB to about 1.2 MB. Removed `Thumbs.db`.
 - **Icons:** removed Font Awesome (not needed).
 - **SEO:** updated `sitemap.xml`; Port Elizabeth now shown as Gqeberha (Port Elizabeth).
+- *Docs:* added screenshots (home, menu and location at desktop, tablet and mobile widths) in docs/screenshots.
 
 ### [1.2.0] - 2026-06-20 (Part 3)
 - Added Lightbox2 gallery, Leaflet map, form validation, `robots.txt` and `sitemap.xml`, and meta tags.
