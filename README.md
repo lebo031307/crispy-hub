@@ -1,8 +1,8 @@
 # Crispy Hub Website
 
 **Module:** WEDE5020 Web Development (The Independent Institute of Education)
-**Student name:** [Mphahlele Lebogang Cynthia].
-**Student number:** [ST10513869].
+**Student name:** Mphahlele Lebogang Cynthia.
+**Student number:** ST10513869.
 **Live site:** https://lebo031307.github.io/crispy-hub/
 
 Crispy Hub is a **fictional** South African fried chicken restaurant, created for a student web development project. It is not connected to any real company.
@@ -52,11 +52,11 @@ WEDE5020/
 ## Screenshots
 Add screenshots (desktop, tablet and mobile) here, taken with the browser developer tools (F12, then the device toolbar):
 
-| Device | Screenshot |
-|---|---|
-| Desktop (1366px) | `docs/screenshots/desktop.png` |
-| Tablet (768px) | `docs/screenshots/tablet.png` |
-| Mobile (390px) | `docs/screenshots/mobile.png` |
+| Page | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Home | <img src="docs/screenshots/home-desktop.png" width="260"> | <img src="docs/screenshots/home-tablet.png" width="180"> | <img src="docs/screenshots/home-mobile.png" width="120"> |
+| Menu | <img src="docs/screenshots/menu-desktop.png" width="260"> | <img src="docs/screenshots/menu-tablet.png" width="180"> | <img src="docs/screenshots/menu-mobile.png" width="120"> |
+| Location | <img src="docs/screenshots/location-desktop.png" width="260"> | <img src="docs/screenshots/location-tablet.png" width="180"> | <img src="docs/screenshots/location-mobile.png" width="120"> |
 
 ## Changelog
 ### [2.0.0] - 2026-12-06 (clean-up)
