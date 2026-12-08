@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hub | Our Menu</title>
+    <meta name="description" content="View the Crispy Hub menu: classic recipe chicken, spicy burgers, sides, drinks, desserts and combo meals for every appetite.">
+    <meta name="keywords" content="Crispy Hub menu, chicken meals, burgers, chips, milkshakes, family combos, fast food menu South Africa">
+    <meta name="author" content="Crispy Hub student project">
+    <link rel="canonical" href="https://lebo031307.github.io/crispy-hub/menu.html">
+    <meta property="og:title" content="Crispy Hub | Our Menu">
+    <meta property="og:description" content="View the Crispy Hub menu: classic recipe chicken, spicy burgers, sides, drinks, desserts and combo meals for every appetite.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/Crispy-hub-logo.png">
+    <!-- Sources and licences for fonts and libraries are listed in README.md -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" width="56" height="56"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active" aria-current="page">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="location.html">Location</a>
+            <a href="enquiries.html">Enquiries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container">
+        <h1>Our menu</h1>
+        <p class="lead">Freshly made meals, chicken boxes, burgers, drinks and desserts. Tap a photo to see it bigger.</p>
+
+        <div class="toolbar">
+            <div>
+                <label for="menu-search">Search the menu</label>
+                <input type="search" id="menu-search" placeholder="e.g. burger, chicken, shake">
+            </div>
+            <div>
+                <label for="menu-sort">Sort by price</label>
+                <select id="menu-sort">
+                    <option value="default">Default order</option>
+                    <option value="low">Lowest first</option>
+                    <option value="high">Highest first</option>
+                </select>
+            </div>
+        </div>
+        <p id="no-results" class="no-results" role="status" hidden>No items match your search.</p>
+
+            <section data-menu-section>
+                <h2>Meal Boxes &amp; Combos</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="69.90">
+                        <a href="images/classic-recipe-meal.jpg" data-lightbox="menu-gallery" data-title="Classic Recipe Meal - R69.90"><img src="images/classic-recipe-meal.jpg" alt="Classic Recipe Meal" loading="lazy"></a>
+                        <h3>Classic Recipe Meal</h3>
+                        <p>3 pieces of Classic Recipe chicken, regular chips, and a drink.</p>
+                        <p class="price">R69.90</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=classic-recipe-meal">Enquire</a>
+                    </article>
+                    <article class="card menu-item" data-price="59.90">
+                        <a href="images/crunch-burger-meal.jpg" data-lightbox="menu-gallery" data-title="Spicy Crunch Burger Box - R59.90"><img src="images/crunch-burger-meal.jpg" alt="Spicy Crunch Burger Box" loading="lazy"></a>
+                        <h3>Spicy Crunch Burger Box</h3>
+                        <p>1 Spicy Burger, 2 Hot Wings, small chips, and a drink.</p>
+                        <p class="price">R59.90</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=spicy-crunch-burger-box">Enquire</a>
+                    </article>
+                </div>
+            </section>
+
+            <section data-menu-section>
+                <h2>Chicken Boxes</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="109.00">
+                        <a href="images/6pc-chicken-share-box.jpg" data-lightbox="menu-gallery" data-title="6 Piece Chicken Share Box - R109.00"><img src="images/6pc-chicken-share-box.jpg" alt="6 Piece Chicken Share Box" loading="lazy"></a>
+                        <h3>6 Piece Chicken Share Box</h3>
+                        <p>6 pieces of our Classic Recipe or Hot &amp; Spicy chicken.</p>
+                        <p class="price">R109.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=6-piece-chicken-share-box">Enquire</a>
+                    </article>
+                    <article class="card menu-item" data-price="175.00">
+                        <a href="images/10pc-family-treat.jpg" data-lightbox="menu-gallery" data-title="10 Piece Family Treat - R175.00"><img src="images/10pc-family-treat.jpg" alt="10 Piece Family Treat" loading="lazy"></a>
+                        <h3>10 Piece Family Treat</h3>
+                        <p>10 pieces of chicken, perfect for the whole family to share.</p>
+                        <p class="price">R175.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=10-piece-family-treat">Enquire</a>
+                    </article>
+                </div>
+            </section>
+
+            <section data-menu-section>
+                <h2>Burgers</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="65.00">
+                        <a href="images/big-boss-burger.jpg" data-lightbox="menu-gallery" data-title="Big Boss Burger - R65.00"><img src="images/big-boss-burger.jpg" alt="Big Boss Burger" loading="lazy"></a>
+                        <h3>Big Boss Burger</h3>
+                        <p>Double crispy fillet, cheese, bacon, and BBQ sauce.</p>
+                        <p class="price">R65.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=big-boss-burger">Enquire</a>
+                    </article>
+                    <article class="card menu-item" data-price="42.00">
+                        <a href="images/classic-spicy-burger.jpg" data-lightbox="menu-gallery" data-title="Classic Spicy Burger - R42.00"><img src="images/classic-spicy-burger.jpg" alt="Classic Spicy Burger" loading="lazy"></a>
+                        <h3>Classic Spicy Burger</h3>
+                        <p>Crispy fillet, lettuce, and our signature sauce.</p>
+                        <p class="price">R42.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=classic-spicy-burger">Enquire</a>
+                    </article>
+                </div>
+            </section>
+
+            <section data-menu-section>
+                <h2>Drinks</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="12.00">
+                        <a href="images/bottled-water.jpg" data-lightbox="menu-gallery" data-title="Bottled Still Water - R12.00"><img src="images/bottled-water.jpg" alt="Bottled Still Water" loading="lazy"></a>
+                        <h3>Bottled Still Water</h3>
+                        <p>500ml refreshing cold bottled water.</p>
+                        <p class="price">R12.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=bottled-still-water">Enquire</a>
+                    </article>
+                    <article class="card menu-item" data-price="15.00">
+                        <a href="images/cold-drinks.jpg" data-lightbox="menu-gallery" data-title="Soft Drink - R15.00"><img src="images/cold-drinks.jpg" alt="Soft Drink" loading="lazy"></a>
+                        <h3>Soft Drink</h3>
+                        <p>Regular 300ml cold drink (cola, orange or lemon-lime).</p>
+                        <p class="price">R15.00</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=soft-drink">Enquire</a>
+                    </article>
+                </div>
+            </section>
+
+            <section data-menu-section>
+                <h2>Desserts</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="18.00">
+                        <a href="images/assorted-ice-cream.jpg" data-lightbox="menu-gallery" data-title="Assorted Ice Cream - R18.00 per scoop"><img src="images/assorted-ice-cream.jpg" alt="Assorted Ice Cream" loading="lazy"></a>
+                        <h3>Assorted Ice Cream</h3>
+                        <p>Choose from vanilla, chocolate, strawberry and more.</p>
+                        <p class="price">R18.00 per scoop</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=assorted-ice-cream">Enquire</a>
+                    </article>
+                    <article class="card menu-item" data-price="29.90">
+                        <a href="images/variety-milkshakes.jpg" data-lightbox="menu-gallery" data-title="Variety Milkshakes - R29.90"><img src="images/variety-milkshakes.jpg" alt="Variety Milkshakes" loading="lazy"></a>
+                        <h3>Variety Milkshakes</h3>
+                        <p>Thick and creamy shakes in chocolate, strawberry, banana and vanilla.</p>
+                        <p class="price">R29.90</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=variety-milkshakes">Enquire</a>
+                    </article>
+                </div>
+            </section>
+
+            <section data-menu-section>
+                <h2>Sides &amp; Soups</h2>
+                <div class="cards">
+                    <article class="card menu-item" data-price="24.90">
+                        <a href="images/creamy-potato-and-herb-soup.jpg" data-lightbox="menu-gallery" data-title="Creamy Potato &amp; Herb Soup - R24.90"><img src="images/creamy-potato-and-herb-soup.jpg" alt="Creamy Potato &amp; Herb Soup" loading="lazy"></a>
+                        <h3>Creamy Potato &amp; Herb Soup</h3>
+                        <p>Hot, hearty potato soup with herbs and a smooth finish.</p>
+                        <p class="price">R24.90</p>
+                        <a class="btn btn-primary" href="enquiries.html?product=creamy-potato-herb-soup">Enquire</a>
+                    </article>
+                </div>
+            </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crispy Hub South Africa. All rights reserved.</p>
+        <p class="small">Crispy Hub is a fictional brand created for a student web development project (IIE, WEDE5020).</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

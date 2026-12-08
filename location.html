@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hub | Find a Branch</title>
+    <meta name="description" content="Find your nearest Crispy Hub branch in Gauteng, Western Cape, KwaZulu-Natal and across South Africa with our interactive map.">
+    <meta name="keywords" content="Crispy Hub locations, branches, restaurant map, Gauteng, Western Cape, KwaZulu-Natal">
+    <meta name="author" content="Crispy Hub student project">
+    <link rel="canonical" href="https://lebo031307.github.io/crispy-hub/location.html">
+    <meta property="og:title" content="Crispy Hub | Find a Branch">
+    <meta property="og:description" content="Find your nearest Crispy Hub branch in Gauteng, Western Cape, KwaZulu-Natal and across South Africa with our interactive map.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/Crispy-hub-logo.png">
+    <!-- Sources and licences for fonts and libraries are listed in README.md -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" width="56" height="56"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="location.html" class="active" aria-current="page">Location</a>
+            <a href="enquiries.html">Enquiries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container">
+        <h1>Our locations</h1>
+        <p class="lead">Find your nearest Crispy Hub restaurant. We have branches in all nine provinces.</p>
+
+        <h2>Branch map</h2>
+        <p>Zoom, drag and tap the markers to see branch details.</p>
+        <div id="js-interactive-map" role="region" aria-label="Map of Crispy Hub branches"></div>
+
+        <h2>Gauteng</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Sandton City</h3>
+                    <p>Shop LG842, Lower Level, Sandton City, Johannesburg</p>
+                    <p class="small">Trading hours: 08:00 - 21:00</p>
+                </li>
+                <li class="card">
+                    <h3>Crispy Hub Menlyn Park</h3>
+                    <p>Shop 217, Menlyn Park Shopping Centre, Pretoria</p>
+                    <p class="small">Trading hours: 07:00 - 22:00</p>
+                </li>
+                <li class="card">
+                    <h3>Crispy Hub Rosebank</h3>
+                    <p>Cradock Avenue, Rosebank, Johannesburg</p>
+                    <p class="small">Trading hours: 06:00 - 22:00</p>
+                </li>
+        </ul>
+
+        <h2>Western Cape</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Canal Walk</h3>
+                    <p>Shop 450, Century City, Cape Town</p>
+                    <p class="small">Trading hours: 08:00 - 21:00</p>
+                </li>
+                <li class="card">
+                    <h3>Crispy Hub Tyger Valley</h3>
+                    <p>Willow Street, Durbanville, Cape Town</p>
+                    <p class="small">Trading hours: 07:00 - 22:00</p>
+                </li>
+        </ul>
+
+        <h2>KwaZulu-Natal</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Gateway Theatre of Shopping</h3>
+                    <p>Level 1, Gateway, Umhlanga Rocks</p>
+                    <p class="small">Trading hours: 08:00 - 21:00</p>
+                </li>
+                <li class="card">
+                    <h3>Crispy Hub Musgrave Centre</h3>
+                    <p>Shop 101, Musgrave Centre, Durban</p>
+                    <p class="small">Trading hours: 08:00 - 20:00</p>
+                </li>
+        </ul>
+
+        <h2>Eastern Cape</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Boardwalk Mall</h3>
+                    <p>Boardwalk Boulevard, Gqeberha (Port Elizabeth)</p>
+                    <p class="small">Trading hours: 08:00 - 21:00</p>
+                </li>
+        </ul>
+
+        <h2>Free State</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Loch Logan Waterfront</h3>
+                    <p>Shop 34, Loch Logan Waterfront, Bloemfontein</p>
+                    <p class="small">Trading hours: 08:00 - 20:00</p>
+                </li>
+        </ul>
+
+        <h2>Limpopo</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Mall of the North</h3>
+                    <p>Shop 120, Mall of the North, Polokwane</p>
+                    <p class="small">Trading hours: 07:30 - 21:00</p>
+                </li>
+        </ul>
+
+        <h2>Mpumalanga</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Riverside Mall</h3>
+                    <p>Shop 56, Riverside Mall, Mbombela (Nelspruit)</p>
+                    <p class="small">Trading hours: 08:00 - 20:30</p>
+                </li>
+        </ul>
+
+        <h2>North West</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Mafikeng Mall</h3>
+                    <p>Shop 89, Mafikeng Mall, Mahikeng</p>
+                    <p class="small">Trading hours: 08:00 - 20:00</p>
+                </li>
+        </ul>
+
+        <h2>Northern Cape</h2>
+        <ul class="cards">
+                <li class="card">
+                    <h3>Crispy Hub Kimberley Mall</h3>
+                    <p>Shop 14, Kimberley Mall, Kimberley</p>
+                    <p class="small">Trading hours: 08:00 - 19:30</p>
+                </li>
+        </ul>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crispy Hub South Africa. All rights reserved.</p>
+        <p class="small">Crispy Hub is a fictional brand created for a student web development project (IIE, WEDE5020).</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    // Interactive branch map (Leaflet + OpenStreetMap tiles)
+    document.addEventListener("DOMContentLoaded", function () {
+        const map = L.map("js-interactive-map").setView([-29.1, 25.7], 5);
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+        }).addTo(map);
+
+        const branches = [
+        {
+                "name": "Sandton City",
+                "lat": -26.1076,
+                "lng": 28.0549,
+                "address": "Shop LG842, Lower Level, Sandton City, Johannesburg",
+                "hours": "08:00 - 21:00"
+        },
+        {
+                "name": "Menlyn Park",
+                "lat": -25.7874,
+                "lng": 28.2796,
+                "address": "Shop 217, Menlyn Park Shopping Centre, Pretoria",
+                "hours": "07:00 - 22:00"
+        },
+        {
+                "name": "Rosebank",
+                "lat": -26.1392,
+                "lng": 28.0419,
+                "address": "Cradock Avenue, Rosebank, Johannesburg",
+                "hours": "06:00 - 22:00"
+        },
+        {
+                "name": "Canal Walk",
+                "lat": -33.8981,
+                "lng": 18.5177,
+                "address": "Shop 450, Century City, Cape Town",
+                "hours": "08:00 - 21:00"
+        },
+        {
+                "name": "Tyger Valley",
+                "lat": -33.8236,
+                "lng": 18.5481,
+                "address": "Willow Street, Durbanville, Cape Town",
+                "hours": "07:00 - 22:00"
+        },
+        {
+                "name": "Gateway Theatre of Shopping",
+                "lat": -29.7394,
+                "lng": 31.0508,
+                "address": "Level 1, Gateway, Umhlanga Rocks",
+                "hours": "08:00 - 21:00"
+        },
+        {
+                "name": "Musgrave Centre",
+                "lat": -29.8617,
+                "lng": 30.9931,
+                "address": "Shop 101, Musgrave Centre, Durban",
+                "hours": "08:00 - 20:00"
+        },
+        {
+                "name": "Boardwalk Mall",
+                "lat": -33.9606,
+                "lng": 25.6022,
+                "address": "Boardwalk Boulevard, Gqeberha (Port Elizabeth)",
+                "hours": "08:00 - 21:00"
+        },
+        {
+                "name": "Loch Logan Waterfront",
+                "lat": -29.1223,
+                "lng": 26.214,
+                "address": "Shop 34, Loch Logan Waterfront, Bloemfontein",
+                "hours": "08:00 - 20:00"
+        },
+        {
+                "name": "Mall of the North",
+                "lat": -23.9036,
+                "lng": 29.4515,
+                "address": "Shop 120, Mall of the North, Polokwane",
+                "hours": "07:30 - 21:00"
+        },
+        {
+                "name": "Riverside Mall",
+                "lat": -25.4652,
+                "lng": 30.9741,
+                "address": "Shop 56, Riverside Mall, Mbombela (Nelspruit)",
+                "hours": "08:00 - 20:30"
+        },
+        {
+                "name": "Mafikeng Mall",
+                "lat": -25.858,
+                "lng": 25.6412,
+                "address": "Shop 89, Mafikeng Mall, Mahikeng",
+                "hours": "08:00 - 20:00"
+        },
+        {
+                "name": "Kimberley Mall",
+                "lat": -28.731,
+                "lng": 24.7626,
+                "address": "Shop 14, Kimberley Mall, Kimberley",
+                "hours": "08:00 - 19:30"
+        }
+];
+
+        branches.forEach(function (b) {
+            L.marker([b.lat, b.lng]).addTo(map)
+                .bindPopup("<strong>Crispy Hub " + b.name + "</strong><br>" + b.address + "<br>Hours: " + b.hours);
+        });
+    });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

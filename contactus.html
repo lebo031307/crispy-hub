@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hub | Contact Us</title>
+    <meta name="description" content="Contact Crispy Hub customer care by phone, WhatsApp, email or the online message form.">
+    <meta name="keywords" content="Crispy Hub contact, customer care, South Africa fast food, feedback">
+    <meta name="author" content="Crispy Hub student project">
+    <link rel="canonical" href="https://lebo031307.github.io/crispy-hub/contactus.html">
+    <meta property="og:title" content="Crispy Hub | Contact Us">
+    <meta property="og:description" content="Contact Crispy Hub customer care by phone, WhatsApp, email or the online message form.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/Crispy-hub-logo.png">
+    <!-- Sources and licences for fonts and libraries are listed in README.md -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" width="56" height="56"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="contactus.html" class="active" aria-current="page">Contact Us</a>
+            <a href="location.html">Location</a>
+            <a href="enquiries.html">Enquiries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container">
+        <h1>Get in touch with Crispy Hub</h1>
+        <p class="lead">We would love to hear from you. Send us a message or use the details below.</p>
+
+        <div class="box" style="margin-top:1.5rem">
+            <h2>Customer care</h2>
+            <p><strong>Telephone:</strong> 011 555 0100</p>
+            <p><strong>WhatsApp:</strong> 082 555 0100</p>
+            <p><strong>Email:</strong> customer.care@crispyhub.example</p>
+            <h2>Head office</h2>
+            <p>Crispy Hub South Africa<br>Private Bag X99, Sandton, 2146<br>125 Daisy Street, Paulshof, Sandton</p>
+            <h2>Operating hours</h2>
+            <p>Customer care centre: Monday to Sunday, 07:00 - 21:00</p>
+        </div>
+
+        <h2>Send us a message</h2>
+        <form id="contact-form" class="form-grid" novalidate>
+            <label for="contact-name">Full name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required>
+            <span class="form-error" id="contact-name-error" aria-live="polite"></span>
+
+            <label for="contact-email">Email address</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required>
+            <span class="form-error" id="contact-email-error" aria-live="polite"></span>
+
+            <label for="contact-phone">Phone number</label>
+            <input type="tel" id="contact-phone" name="phone" autocomplete="tel" placeholder="082 123 4567" required>
+            <span class="form-error" id="contact-phone-error" aria-live="polite"></span>
+
+            <label for="contact-topic">Type of message</label>
+            <select id="contact-topic" name="topic" required>
+                <option value="">Select an option</option>
+                <option>General message</option>
+                <option>Compliment</option>
+                <option>Complaint</option>
+                <option>Job application</option>
+            </select>
+            <span class="form-error" id="contact-topic-error" aria-live="polite"></span>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="6" maxlength="1000" required></textarea>
+            <span class="form-error" id="contact-message-error" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-primary">Prepare email</button>
+            <div id="contact-result" class="toast" role="status" aria-live="polite"></div>
+        </form>
+
+        <h2>Follow our channels</h2>
+        <div class="social-icons-grid">
+                    
+                    <a target="_blank" rel="noopener" href="https://facebook.com" class="social-icon-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" class="icon-svg"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.85z"/></svg>
+                    </a>
+            
+                    <a target="_blank" rel="noopener" href="https://instagram.com" class="social-icon-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+            
+                    <a target="_blank" rel="noopener" href="https://twitter.com" class="social-icon-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" class="icon-svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+            
+                    <a target="_blank" rel="noopener" href="https://tiktok.com" class="social-icon-link" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" class="icon-svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.63 4.16 1.02.11 2.07.04 3.12.06v3.82c-1.33-.02-2.64-.45-3.74-1.23-.1 1.93-.03 3.87-.03 5.8 0 3.63-2.34 7.07-5.91 7.78-3.64.79-7.54-1.33-8.62-4.85-1.21-3.66.72-7.88 4.41-9.05.34-.11.69-.19 1.05-.24v3.91c-1.23.23-2.31 1.15-2.6 2.37-.42 1.62.53 3.42 2.14 3.89 1.61.51 3.51-.37 3.94-2.03.11-.42.14-.85.13-1.28V0z"/></svg>
+                    </a>
+            
+                </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crispy Hub South Africa. All rights reserved.</p>
+        <p class="small">Crispy Hub is a fictional brand created for a student web development project (IIE, WEDE5020).</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

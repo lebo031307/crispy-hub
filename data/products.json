@@ -1,0 +1,128 @@
+[
+  {
+    "id": "classic-recipe-meal",
+    "name": "Classic Recipe Meal",
+    "category": "Meal Boxes & Combos",
+    "price": 69.9,
+    "description": "3 pieces of Classic Recipe chicken, regular chips, and a drink.",
+    "image": "images/classic-recipe-meal.jpg",
+    "available": true
+  },
+  {
+    "id": "spicy-crunch-burger-box",
+    "name": "Spicy Crunch Burger Box",
+    "category": "Meal Boxes & Combos",
+    "price": 59.9,
+    "description": "1 Spicy Burger, 2 Hot Wings, small chips, and a drink.",
+    "image": "images/crunch-burger-meal.jpg",
+    "available": true
+  },
+  {
+    "id": "6-piece-chicken-share-box",
+    "name": "6 Piece Chicken Share Box",
+    "category": "Chicken Boxes",
+    "price": 109.0,
+    "description": "6 pieces of our Classic Recipe or Hot & Spicy chicken.",
+    "image": "images/6pc-chicken-share-box.jpg",
+    "available": true
+  },
+  {
+    "id": "10-piece-family-treat",
+    "name": "10 Piece Family Treat",
+    "category": "Chicken Boxes",
+    "price": 175.0,
+    "description": "10 pieces of chicken, perfect for the whole family to share.",
+    "image": "images/10pc-family-treat.jpg",
+    "available": true
+  },
+  {
+    "id": "big-boss-burger",
+    "name": "Big Boss Burger",
+    "category": "Burgers",
+    "price": 65.0,
+    "description": "Double crispy fillet, cheese, bacon, and BBQ sauce.",
+    "image": "images/big-boss-burger.jpg",
+    "available": true
+  },
+  {
+    "id": "classic-spicy-burger",
+    "name": "Classic Spicy Burger",
+    "category": "Burgers",
+    "price": 42.0,
+    "description": "Crispy fillet, lettuce, and our signature sauce.",
+    "image": "images/classic-spicy-burger.jpg",
+    "available": true
+  },
+  {
+    "id": "bottled-still-water",
+    "name": "Bottled Still Water",
+    "category": "Drinks",
+    "price": 12.0,
+    "description": "500ml refreshing cold bottled water.",
+    "image": "images/bottled-water.jpg",
+    "available": true
+  },
+  {
+    "id": "soft-drink",
+    "name": "Soft Drink",
+    "category": "Drinks",
+    "price": 15.0,
+    "description": "Regular 300ml cold drink (cola, orange or lemon-lime).",
+    "image": "images/cold-drinks.jpg",
+    "available": true
+  },
+  {
+    "id": "assorted-ice-cream",
+    "name": "Assorted Ice Cream",
+    "category": "Desserts",
+    "price": 18.0,
+    "description": "Choose from vanilla, chocolate, strawberry and more.",
+    "image": "images/assorted-ice-cream.jpg",
+    "available": true
+  },
+  {
+    "id": "variety-milkshakes",
+    "name": "Variety Milkshakes",
+    "category": "Desserts",
+    "price": 29.9,
+    "description": "Thick and creamy shakes in chocolate, strawberry, banana and vanilla.",
+    "image": "images/variety-milkshakes.jpg",
+    "available": true
+  },
+  {
+    "id": "creamy-potato-herb-soup",
+    "name": "Creamy Potato & Herb Soup",
+    "category": "Sides & Soups",
+    "price": 24.9,
+    "description": "Hot, hearty potato soup with herbs and a smooth finish.",
+    "image": "images/creamy-potato-and-herb-soup.jpg",
+    "available": true
+  },
+  {
+    "id": "weekend-bucket-special",
+    "name": "Weekend Bucket Special",
+    "category": "Promotions",
+    "price": 149.9,
+    "description": "10 Piece Chicken Bucket + 2 Large Chips. Normal price R210.00.",
+    "image": "images/weekend-bucket.jpg",
+    "available": true
+  },
+  {
+    "id": "double-burger-combo",
+    "name": "Double Burger Combo",
+    "category": "Promotions",
+    "price": 79.9,
+    "description": "2 Spicy Burgers + 2 Regular Drinks. Normal price R110.00.",
+    "image": "images/double-burger-combo.jpg",
+    "available": true
+  },
+  {
+    "id": "full-feast-meal",
+    "name": "Full Feast Meal",
+    "category": "Promotions",
+    "price": 199.9,
+    "description": "6 Piece Chicken, 2 Burgers, Large Chips & 1.5L Drink. Normal price R250.00.",
+    "image": "images/full-feast-meal.jpg",
+    "available": true
+  }
+]

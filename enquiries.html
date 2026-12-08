@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hub | Product Enquiries</title>
+    <meta name="description" content="Enquire about Crispy Hub products, prices, availability and large orders. Get an instant estimate.">
+    <meta name="keywords" content="Crispy Hub enquiry, price, availability, party order, South Africa fast food">
+    <meta name="author" content="Crispy Hub student project">
+    <link rel="canonical" href="https://lebo031307.github.io/crispy-hub/enquiries.html">
+    <meta property="og:title" content="Crispy Hub | Product Enquiries">
+    <meta property="og:description" content="Enquire about Crispy Hub products, prices, availability and large orders. Get an instant estimate.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/Crispy-hub-logo.png">
+    <!-- Sources and licences for fonts and libraries are listed in README.md -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" width="56" height="56"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="location.html">Location</a>
+            <a href="enquiries.html" class="active" aria-current="page">Enquiries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container">
+        <h1>Product enquiry</h1>
+        <p class="lead">Ask about the price and availability of a product, or about a large order. We will show you an estimate straight away.</p>
+
+        <form id="enquiry-form" class="form-grid" novalidate>
+            <label for="enq-name">Full name</label>
+            <input type="text" id="enq-name" name="name" autocomplete="name" required>
+            <span class="form-error" id="enq-name-error" aria-live="polite"></span>
+
+            <label for="enq-email">Email address</label>
+            <input type="email" id="enq-email" name="email" autocomplete="email" required>
+            <span class="form-error" id="enq-email-error" aria-live="polite"></span>
+
+            <label for="enq-phone">Phone number</label>
+            <input type="tel" id="enq-phone" name="phone" autocomplete="tel" placeholder="082 123 4567" required>
+            <span class="form-error" id="enq-phone-error" aria-live="polite"></span>
+
+            <label for="enq-type">Type of enquiry</label>
+            <select id="enq-type" name="type" required>
+                <option value="">Select an option</option>
+                <option>Product price and availability</option>
+                <option>Large or party order</option>
+                <option>Delivery question</option>
+            </select>
+            <span class="form-error" id="enq-type-error" aria-live="polite"></span>
+
+            <label for="enq-product">Product</label>
+            <select id="enq-product" name="product" required>
+                <option value="" data-price="0">Select a product</option>
+                    <optgroup label="Meal Boxes &amp; Combos">
+                        <option value="classic-recipe-meal" data-price="69.90">Classic Recipe Meal - R69.90</option>
+                        <option value="spicy-crunch-burger-box" data-price="59.90">Spicy Crunch Burger Box - R59.90</option>
+                    </optgroup>
+                    <optgroup label="Chicken Boxes">
+                        <option value="6-piece-chicken-share-box" data-price="109.00">6 Piece Chicken Share Box - R109.00</option>
+                        <option value="10-piece-family-treat" data-price="175.00">10 Piece Family Treat - R175.00</option>
+                    </optgroup>
+                    <optgroup label="Burgers">
+                        <option value="big-boss-burger" data-price="65.00">Big Boss Burger - R65.00</option>
+                        <option value="classic-spicy-burger" data-price="42.00">Classic Spicy Burger - R42.00</option>
+                    </optgroup>
+                    <optgroup label="Drinks">
+                        <option value="bottled-still-water" data-price="12.00">Bottled Still Water - R12.00</option>
+                        <option value="soft-drink" data-price="15.00">Soft Drink - R15.00</option>
+                    </optgroup>
+                    <optgroup label="Desserts">
+                        <option value="assorted-ice-cream" data-price="18.00">Assorted Ice Cream - R18.00 per scoop</option>
+                        <option value="variety-milkshakes" data-price="29.90">Variety Milkshakes - R29.90</option>
+                    </optgroup>
+                    <optgroup label="Sides &amp; Soups">
+                        <option value="creamy-potato-herb-soup" data-price="24.90">Creamy Potato &amp; Herb Soup - R24.90</option>
+                    </optgroup>
+                    <optgroup label="Promotions">
+                        <option value="weekend-bucket-special" data-price="149.90">Weekend Bucket Special - R149.90</option>
+                        <option value="double-burger-combo" data-price="79.90">Double Burger Combo - R79.90</option>
+                        <option value="full-feast-meal" data-price="199.90">Full Feast Meal - R199.90</option>
+                    </optgroup>
+            </select>
+            <span class="form-error" id="enq-product-error" aria-live="polite"></span>
+
+            <label for="enq-qty">Quantity</label>
+            <input type="number" id="enq-qty" name="quantity" min="1" max="100" value="1" required>
+            <span class="form-error" id="enq-qty-error" aria-live="polite"></span>
+
+            <label for="enq-store">Store</label>
+            <select id="enq-store" name="store" required>
+                <option value="">Select a store</option>
+                    <option value="sandton-city">Sandton City</option>
+                    <option value="menlyn-park">Menlyn Park</option>
+                    <option value="rosebank">Rosebank</option>
+                    <option value="canal-walk">Canal Walk</option>
+                    <option value="tyger-valley">Tyger Valley</option>
+                    <option value="gateway-theatre-of-shopping">Gateway Theatre of Shopping</option>
+                    <option value="musgrave-centre">Musgrave Centre</option>
+                    <option value="boardwalk-mall">Boardwalk Mall</option>
+                    <option value="loch-logan-waterfront">Loch Logan Waterfront</option>
+                    <option value="mall-of-the-north">Mall of the North</option>
+                    <option value="riverside-mall">Riverside Mall</option>
+                    <option value="mafikeng-mall">Mafikeng Mall</option>
+                    <option value="kimberley-mall">Kimberley Mall</option>
+            </select>
+            <span class="form-error" id="enq-store-error" aria-live="polite"></span>
+
+            <label for="enq-date">Date needed</label>
+            <input type="date" id="enq-date" name="date" required>
+            <span class="form-error" id="enq-date-error" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-primary">Get estimate</button>
+            <div id="enquiry-result" class="toast" role="status" aria-live="polite"></div>
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crispy Hub South Africa. All rights reserved.</p>
+        <p class="small">Crispy Hub is a fictional brand created for a student web development project (IIE, WEDE5020).</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

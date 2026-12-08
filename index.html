@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hub | Hot. Fresh. Crunchy.</title>
+    <meta name="description" content="Crispy Hub serves crispy fried chicken, burgers, meals and deals across South Africa. Quality food, great value and friendly service.">
+    <meta name="keywords" content="Crispy Hub, fried chicken, South Africa fast food, burgers, meal combos, takeaway, family meals">
+    <meta name="author" content="Crispy Hub student project">
+    <link rel="canonical" href="https://lebo031307.github.io/crispy-hub/index.html">
+    <meta property="og:title" content="Crispy Hub | Hot. Fresh. Crunchy.">
+    <meta property="og:description" content="Crispy Hub serves crispy fried chicken, burgers, meals and deals across South Africa. Quality food, great value and friendly service.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/Crispy-hub-logo.png">
+    <!-- Sources and licences for fonts and libraries are listed in README.md -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" width="56" height="56"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="location.html">Location</a>
+            <a href="enquiries.html">Enquiries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <h1>Hot. Fresh. Crunchy.</h1>
+            <p>Welcome to Crispy Hub South Africa, home of delicious fried chicken.</p>
+            <a href="menu.html" class="btn">View our menu</a>
+        </section>
+
+        <div class="container">
+            <section>
+                <h2>Welcome to Crispy Hub</h2>
+                <p>Whether you want a quick meal, a family feast or something for a special occasion, we have something for everyone.</p>
+                <div class="cards" style="margin-top:1.25rem">
+                    <article class="card">
+                        <a href="images/delicious-meals.jpg" data-lightbox="home-gallery" data-title="Delicious meals"><img src="images/delicious-meals.jpg" alt="A tray of burgers, chicken and chips with a cold drink" loading="lazy"></a>
+                        <h3>Delicious meals</h3>
+                        <p>From burgers to buckets.</p>
+                    </article>
+                    <article class="card">
+                        <a href="images/great-value-meal.jpg" data-lightbox="home-gallery" data-title="Great value meals"><img src="images/great-value-meal.jpg" alt="A spread of burgers, chips and milkshakes" loading="lazy"></a>
+                        <h3>Great value</h3>
+                        <p>Amazing deals every day.</p>
+                    </article>
+                    <article class="card">
+                        <a href="location.html"><img src="images/Crispy-hub-logo.png" alt="Crispy Hub logo" loading="lazy"></a>
+                        <h3>Find a branch</h3>
+                        <p>Branches in all nine provinces. <a href="location.html">See the map</a>.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Loaded with JavaScript (fetch) from data/products.json -->
+            <section>
+                <h2>Today&rsquo;s deal</h2>
+                <div id="deal-of-the-day" class="card" style="max-width:360px"><p>Loading today&rsquo;s deal...</p></div>
+            </section>
+
+            <section>
+                <h2>About Crispy Hub</h2>
+                <h3>Our story</h3>
+                <p>Crispy Hub is imagined as a South African fried chicken restaurant chain that started with one small store in Johannesburg and grew to branches across the country. Every meal is freshly made, seasoned with our own spice blend and served hot.</p>
+                <h3 style="margin-top:1rem">Mission</h3>
+                <p>To serve delicious, high-quality food in a friendly, fast and clean environment that offers great value to our customers.</p>
+                <h3 style="margin-top:1rem">Vision</h3>
+                <p>To be South Africa&rsquo;s most loved fried chicken and fast food restaurant.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crispy Hub South Africa. All rights reserved.</p>
+        <p class="small">Crispy Hub is a fictional brand created for a student web development project (IIE, WEDE5020).</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
